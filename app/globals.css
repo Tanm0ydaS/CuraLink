@@ -1,0 +1,13 @@
+/* Tailwind v4 base reset */
+@import "tailwindcss";
+
+/* Custom global styles (optional) */
+body {
+  background: #f9fafb;
+  font-family: system-ui, sans-serif;
+}
+/* smoother transform rendering for interactive elements */
+button, a {
+  will-change: transform;
+}
+
